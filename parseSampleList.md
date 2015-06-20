@@ -1,4 +1,3 @@
-## parseSampleList
 This script is used to create config files e.g. for [music_crab3](https://github.com/Aachen-3A/tools3a/wiki/music_crab3).
 
 **What is does**
