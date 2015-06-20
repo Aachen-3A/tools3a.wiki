@@ -21,5 +21,5 @@ Most defaults are set correctly if music_crab3 is used with the PxlSkimmer, make
 
 `music_crab3.py -g MCRUN2_74_V9 mc_test.txt`
 
-### Important command line options
+#### Important command line options
 * **--noTag** music_crab3 checks if the analysis repository (e.g. the skimmer repo) is currently at a tagged commit. The default option does not perform any submissions without a tag in order to prevent you from unintended submissions with a development state of the repo. Use --noTag if you want to submit anyways
