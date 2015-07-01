@@ -34,3 +34,8 @@ Make sure to set the following options if you want to use music_crab3 for analys
 ### Data aggregation by music_crab
 Music_crab3 gathers information about the dataset from several sources (das, MCM, etc.) and stores it together with submission information into a csv file. This information includes cross sections, filter efficiencies, the analysis repo tag, the used global tag and more.
 
+
+### watching the jobs:
+Use watchdog.py (simple and works) or watchfrog.py to watch the progress.
+More information on watch_animals
+
