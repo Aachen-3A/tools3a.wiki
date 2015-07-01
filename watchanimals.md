@@ -10,3 +10,5 @@ Displays the status in a curses gui, resubmission sometimes works :-)
 
 Crab3 resubmits most of the files automatically!!
 A nice overview of your jobs is at the [glidemon page](http://glidemon.web.cern.ch/glidemon/users.php?type=crab3).
+
+In some cases crab3 sets its own python version, be sure to set up cmssw when using the animals.
