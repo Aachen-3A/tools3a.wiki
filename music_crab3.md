@@ -37,5 +37,5 @@ Music_crab3 gathers information about the dataset from several sources (das, MCM
 
 ### watching the jobs:
 Use watchdog.py (simple and works) or watchfrog.py to watch the progress.
-More information on watch_animals
+More information on [watchanimals](https://github.com/Aachen-3A/tools3a/wiki/watchanimals)
 
