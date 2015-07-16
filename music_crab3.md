@@ -2,7 +2,7 @@ This article describes music_crab3, a tool to submit analysis jobs to the GRID u
 The script is optimized to handle job submissions for the TAPAS/PxlSkimmer, but it can be used to submit other crab jobs too.
 
 ### Preparing your skimlist
-The basic starting point for each skim is a simple text file with one datasetpath. You may find
+The basic starting point for each skim is a simple text file with one datasetpath per line. You may find
 your samples using the [CMS Data Aggregation Service](https://cmsweb.cern.ch/das/).
 
 The next step is to prepare your list using the script [parseSampleList](https://github.com/Aachen-3A/tools3a/wiki/parseSampleList) from the [TAPAS/tools3a](https://github.com/Aachen-3A/tools3a) repository.
