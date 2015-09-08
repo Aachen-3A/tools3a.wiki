@@ -1,5 +1,3 @@
-# RemoteAnalysis.py
-
 Lets you submit your analysis to the Grid. 
 
 ### How to use: 
