@@ -46,7 +46,7 @@ More information on [watchanimals](https://github.com/Aachen-3A/tools3a/wiki/wat
 
 ### Troubleshooting:
 
-`ImportError: 
+*`ImportError: 
 Bad magic number in /.../TAPAS/tools3a/scripts/crabConfigParser.pyc`
 
 The .pyc file was created with a wrong python version. To fix this, delete the file and rerun music_crab3.py. Make sure that you have the proper python version (the one from source /cvmfs/cms.cern.ch/crab3/crab.sh)
